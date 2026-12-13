@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.2.2 (9 December 2026) builds maps anew (map version 7)**: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it and shows what gets better (windows on round buildings, glass façades, parked cars, trees, tram crossings).
-> *0.2.2 baut Karten neu (Kartenversion 7): jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an und zeigt, was besser wird (Fenster an runden Gebäuden, Glasfassaden, geparkte Autos, Bäume, Straßenbahnübergänge).*
+> **0.2.3 (13 December 2026): Berlin and Hesse** under *New area*; LAN games: a player with a big map no longer drops out while loading, the controller closes map and menu again on the host. No rebuild needed: maps from 0.2.2 stay current.
+> *0.2.3: Berlin und Hessen unter New area; LAN-Spiele: wer eine große Karte lädt, fliegt nicht mehr raus, und der Controller schließt Karte und Menü beim Host wieder. Kein Neubau nötig: Karten aus 0.2.2 bleiben aktuell.*
 
 Drive and walk through real places, built on your PC from open map data.
 
