@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.2.3 (13 December 2026): Berlin and Hesse** under *New area*; LAN games: a player with a big map no longer drops out while loading, the controller closes map and menu again on the host. No rebuild needed: maps from 0.2.2 stay current.
-> *0.2.3: Berlin und Hessen unter New area; LAN-Spiele: wer eine große Karte lädt, fliegt nicht mehr raus, und der Controller schließt Karte und Menü beim Host wieder. Kein Neubau nötig: Karten aus 0.2.2 bleiben aktuell.*
+> **0.2.4 (16 December 2026): far fewer things stop the car** (junctions, ramps, tracks, passages through houses, nothing standing in the lanes) and more official open data: surveyed road widths, noise barriers, land use and real tree species. **Rebuild your maps** once (*Rebuild...* in the area list): the map version rises to 8.
+> *0.2.4: viel weniger hält das Auto auf (Kreuzungen, Rampen, Gleise, Durchfahrten durch Häuser, nichts mehr auf der Fahrspur) und mehr amtliche offene Daten: vermessene Fahrbahnbreiten, Lärmschutzwände, Landnutzung und echte Baumarten. Karten einmal neu bauen (Rebuild... in der Gebietsliste): die Kartenversion steigt auf 8.*
 
 Drive and walk through real places, built on your PC from open map data.
 
