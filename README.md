@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.2.4 (16 December 2026): far fewer things stop the car** (junctions, ramps, tracks, passages through houses, nothing standing in the lanes) and more official open data: surveyed road widths, noise barriers, land use and real tree species. **Rebuild your maps** once (*Rebuild...* in the area list): the map version rises to 8.
-> *0.2.4: viel weniger hält das Auto auf (Kreuzungen, Rampen, Gleise, Durchfahrten durch Häuser, nichts mehr auf der Fahrspur) und mehr amtliche offene Daten: vermessene Fahrbahnbreiten, Lärmschutzwände, Landnutzung und echte Baumarten. Karten einmal neu bauen (Rebuild... in der Gebietsliste): die Kartenversion steigt auf 8.*
+> **0.2.5 (18 December 2026): maps of Lower Saxony, Bremen and Hamburg**, garages with doors and houses with real front doors, six kinds of parked cars, and again fewer things stop the car at bridges, tunnels and underpasses. **Rebuild your maps** once (*Rebuild...* in the area list): the map version rises to 9.
+> *0.2.5: Karten von Niedersachsen, Bremen und Hamburg, Garagen mit Toren und Häuser mit echten Haustüren, sechs Arten geparkter Autos, und wieder weniger hält das Auto an Brücken, Tunneln und Unterführungen auf. Karten einmal neu bauen (Rebuild... in der Gebietsliste): die Kartenversion steigt auf 9.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -45,7 +45,7 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
 
 ### 4. Play
 - **First time:** "Choose area" → "Starter Town" → **"Drive"**: a made-up village, playable at once.
-- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast) and **Saxony**, also across the German–Polish border (the Polish side downloads slowly, about half an hour for 3 × 3 km); other German states as far as they publish open 3D building data.
+- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast), **Saxony**, **Lower Saxony**, **Bremen** and **Hamburg**, also across the German–Polish border (the Polish side downloads slowly, about half an hour for 3 × 3 km); other German states as far as they publish open 3D building data.
 - **Choppy?** Choose **Low** in "Settings".
 
 **Keys and gamepad**
