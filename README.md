@@ -5,7 +5,7 @@
 
 Drive and walk through real places, built on your PC from open map data.
 
-**[➜ Download the latest version](https://github.com/mimiundmomotv-wq/HomeRoute-Releases/releases/latest)**
+**[➜ Download the latest version](https://github.com/Home-Route1/HomeRoute-Releases/releases/latest)**
 
 ## Why Home Route
 Ever since I was a child, I have dreamed of a driving game set in the real world: one where I could drive through my own neighbourhood. I spent countless hours in other driving simulators, and whenever one came with a track editor, I rebuilt the places that mattered to me. With plenty of childhood imagination, they turned into fantastic tours. Now the time has come to make it happen, and not only for my own neighbourhood. Have fun!
@@ -21,7 +21,7 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
 - An internet connection for building new areas.
 
 ### 1. Download
-1. Open the **[latest version](https://github.com/mimiundmomotv-wq/HomeRoute-Releases/releases/latest)** page.
+1. Open the **[latest version](https://github.com/Home-Route1/HomeRoute-Releases/releases/latest)** page.
 2. Scroll down to **Assets**.
 3. Click **`HomeRoute-…-Linux-x86_64.tar.gz`** (the big file, a few hundred MB).
    You do **not** need "Source code (zip)" or "Source code (tar.gz)": GitHub adds them automatically and they only contain this guide.
