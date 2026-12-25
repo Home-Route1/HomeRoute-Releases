@@ -1,11 +1,26 @@
 # Home Route – Downloads
 
-> **0.2.7 (24 December 2026): again fewer things stop the car**: no wall across the road where two tunnels meet, no junctions dug into pits, no humps before underpasses, no earth at the start of bridges or behind tunnel entrances, no steps between a street and the lane beside it, city railway viaducts at their height all along, and no parked cars on grass under trees. **Rebuild your maps** once (*Rebuild...* in the area list): the map version rises to 11.
-> *0.2.7: wieder weniger hält das Auto auf: keine Wand mehr quer über der Fahrbahn, wo sich zwei Tunnel treffen, keine in Gruben gegrabenen Kreuzungen, keine Buckel vor Unterführungen, keine Erde am Anfang von Brücken oder hinter Tunneleinfahrten, keine Stufen zwischen einer Straße und der Spur daneben, Stadtbahn-Viadukte durchgehend in ihrer Höhe und keine geparkten Autos mehr auf Rasen unter Bäumen. Karten einmal neu bauen (Rebuild... in der Gebietsliste): die Kartenversion steigt auf 11.*
+> **0.2.8 (25 December 2026): the game's new face**: every screen in one dark, colourful look with a new main menu and a small pause menu, five more cars to choose and a horn, a **route planner** in the map whose route the autopilot can drive, and "Standard" as the serious driving mode without the fun options. **No rebuild needed:** maps from 0.2.7 stay current (map version 11); older maps are rebuilt once (the list of maps says "rebuild recommended").
+> *0.2.8: das neue Gesicht des Spiels: alle Bildschirme in einem dunklen, bunten Look mit neuem Hauptmenü und kleinem Pausenmenü, fünf weitere Autos zur Wahl und eine Hupe, ein Routenplaner in der Karte, dessen Route der Autopilot fahren kann, und „Standard" als ernster Fahrmodus ohne die Spaß-Optionen. Kein Neubau nötig: Karten aus 0.2.7 bleiben aktuell (Kartenversion 11); ältere Karten einmal neu bauen (die Kartenliste sagt „rebuild recommended").*
 
 Drive and walk through real places, built on your PC from open map data.
 
 **[➜ Download the latest version](https://github.com/Home-Route1/HomeRoute-Releases/releases/latest)**
+
+<p align="center">
+  <img src="images/drive-to-town.jpg" width="100%" alt="The player's red car on a country road, driving towards the starter town">
+</p>
+<p align="center">
+  <img src="images/start-screen.jpg" width="32%" alt="The main menu, Drive: the starter town's page with Play and Host">
+  <img src="images/water-pistol.jpg" width="32%" alt="The prince on foot beside the car, aiming the water pistol">
+  <img src="images/esc-menu.jpg" width="32%" alt="The pause menu over the starter town">
+</p>
+<p align="center">
+  <img src="images/character.jpg" width="32%" alt="The Character page: name, prince or princess, colour and one of six cars">
+  <img src="images/route-planner.jpg" width="32%" alt="The map with the route planner: a route through the starter town as a line, start and destination fields at the left">
+  <img src="images/route-hint.jpg" width="32%" alt="Driving along a route: the line at the top left says the next turn and how far it is, the autopilot drives">
+</p>
+<p align="center"><sub>All pictures from the starter town that comes with the game (no real place); CC BY-SA 4.0, as they show the prince figure.</sub></p>
 
 ## Why Home Route
 Ever since I was a child, I have dreamed of a driving game set in the real world: one where I could drive through my own neighbourhood. I spent countless hours in other driving simulators, and whenever one came with a track editor, I rebuilt the places that mattered to me. With plenty of childhood imagination, they turned into fantastic tours. Now the time has come to make it happen, and not only for my own neighbourhood. Have fun!
@@ -43,10 +58,14 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
      ```
 3. The first start takes a little longer (up to a minute) while the graphics are prepared.
 
+**Steam / Steam Deck:** to start the game from Steam (on the Steam Deck: in desktop mode), open Steam → Games → "Add a Non-Steam Game to My Library" and choose `HomeRoute.sh`. The game brings its own icon and start-up picture; the folder `SteamArt` beside the game holds pictures for the Steam library (how to set them: `README.txt` in the archive).
+
 ### 4. Play
-- **First time:** "Choose area" → "Starter Town" → **"Drive"**: a made-up village, playable at once.
-- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast), **Saxony**, **Lower Saxony**, **Bremen**, **Hamburg**, **Bavaria**, **Baden-Württemberg**, **Saarland** and **Saxony-Anhalt**, also across the German–Polish border (the Polish side downloads slowly, about half an hour for 3 × 3 km); other German states as far as they publish open 3D building data.
-- **Choppy?** Choose **Low** in "Settings".
+- **The main menu** has a list on the left (Continue, Character, Drive, Join game, Settings, Controls, Credits, Send feedback, Quit game) and the chosen entry's page on the right. At the very first start the **Character** page opens: choose a name, a figure (prince or princess), a colour and one of six cars (sedan, small car, estate car, SUV, van, camper van). Gamepad: A goes from the list into its page, B one level back.
+- **First time:** "Drive" → "Starter Town" → **"Play"**: a made-up village, playable at once. Later, **"Continue"** at the top of the list starts the map you drove last.
+- **Build your own place:** "Drive" → "New area" → type a town or street → pick a hit → choose the size and the photo quality (the estimated build time stands beside them) → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size; you may leave the page meanwhile, the "Drive" entry shows the progress. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast), **Saxony**, **Lower Saxony**, **Bremen**, **Hamburg**, **Bavaria**, **Baden-Württemberg**, **Saarland** and **Saxony-Anhalt**, also across the German–Polish border (the Polish side downloads slowly, about half an hour for 3 × 3 km); other German states as far as they publish open 3D building data.
+- **While driving**, Esc (gamepad: Menu) opens the small pause menu: Resume, Settings, Controls, Players (in a LAN game), Back to main menu, Quit game. A few key hints at the bottom left show what works right now; "Controls" lists every key and button.
+- **Choppy?** Choose **Low** in "Settings". The size of the menus is a setting too (Settings → Display: Automatic, Small, Medium, Large).
 
 **Keys and gamepad**
 
@@ -62,6 +81,7 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 | Tricks in the air: spin (left / right), flip (up / down) | ↑ ↓ ← → | Right stick |
 | Roll in the air | hold Space + ← / → | hold A + right stick |
 | Turbo (when the boost bar is full) | Shift | LB |
+| Horn (in the car, while held) | G | RB |
 | Parking brake | P | D-pad left |
 | Get out / get in (next to another player's car: ride along) | F | Y |
 | Run (on foot) | hold Shift | hold A (L3: on / off) |
@@ -69,6 +89,9 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 | Put the car back on its wheels | R | B (in the car) |
 | Back to the start | H | D-pad down |
 | Map | Tab | View |
+| Route: the autopilot drives it (in the car; again: you drive) | N | R3 |
+| Route: end it | X | View, then X |
+| Route to the next open mark | the map's button | View, then Y |
 | Fly (F lands you on foot again) | V | D-pad right |
 | Fly up / down; faster / slower | E / Q; hold Shift / Ctrl | RB / LB; hold A or L3 / R3 |
 | Mark a spot with a comment (for bug reports) | M | D-pad up |
@@ -77,21 +100,23 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 | Squirt water (on foot; the tank refills by itself) | Left mouse button | RT |
 | View through your eyes / from behind (on foot) | Right mouse button | R3 |
 
-**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. On the Steam Deck the gamepad also works in desktop mode (game started without Steam); in the map the D-pad moves the map. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: marking with the controls brings up Steam's keyboard; Steam + X opens and closes it).
+**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; search a street to jump there, or click a place (gamepad: the left stick moves the pointer, A clicks) and choose "Go there", "Route to here" or "Route from here". **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. On the Steam Deck the gamepad also works in desktop mode (game started without Steam); in the map the D-pad moves the map. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) needs a keyboard; on the Steam Deck Steam's on-screen keyboard comes up when you choose a text field by touch or with the pointer and for a mark's comment (Steam + X opens and closes it).
+
+**Route planner (in the map):** type a street into "Destination" (with a house number where the map knows it) and pick a hit, or press a place on the map and choose "Route to here". The route is the shortest way for cars along the map's own roads, with one-way streets in their direction; nothing is looked up on the internet. It starts where you are unless you set "Start". The map shows it as a line, and a line at the top left of the game says what comes next ("in 200 m right into … · 1.4 km to go"). In the car, **N** (gamepad: R3) lets the autopilot drive it while you look around or set marks; steering, a pedal or the handbrake gives the car back to you, and the route stays. The route is yours, not the car's: it stays when you get out, call the car or ride along with someone, and it is worked out again when you leave it or jump somewhere else. It ends at the destination by itself, or with **X** (gamepad: View, then X; the map's "End route"). "Next open mark" leads to the nearest of your marks in this map. In a LAN game everyone has their own route and nobody sees another's. It is off during a race and is not saved.
 
 **Stunt points:** a trick scores, a plain jump does not. Spin, flip or roll the car in the air (the trick ends once the car touches the ground with its body: an edge, a side, the roof), fly over railings, water or roads, or turn it round with the handbrake from about 20 km/h (HANDBRAKE 180!). Land on all four wheels for double points; a different trick right after the last one (within 2 s, while driving) raises the combo, the same trick again gives less. The points fill the boost bar at the bottom: when it is full, the jump is a super jump and Shift / LB gives 3 s of turbo.
 
-**Your car** is a sedan in your player colour with your name on the number plates, brake lights, a little exhaust steam and spinning wheels; in a LAN game every car shows its player's name.
+**Your car:** choose one of six under "Character" on the main menu: a sedan, a small car, an estate car, an SUV, a van or a camper van, each with its own size, weight, pull, top speed and turning circle. It is painted in your player colour with your name on the number plates, and shows brake lights, a little exhaust steam and spinning wheels; in a LAN game the others see the car you chose, and a heavy car shoves a light one further than the other way round. The horn (G, gamepad RB) has its own voice for every car.
 
-**Driving models:** "Arcade", the start setting, turns tighter and grips more in bends; "Standard" drives like a real car (as up to 0.1.9). Choose under Esc → Settings → Driving. In a LAN game the host chooses one for everyone.
+**Driving mode** (the switch at the top of "Drive", or Settings → Driving): "Arcade", the start setting, turns tighter, grips more in bends and has all the fun. "Standard" is the serious mode: the car drives like a real one and the fun options are off, whatever is set under Settings → Fun: no car jump, no rubber car, no stunt points (no counter, no boost bar, no turbo, no super jump), no spinning or flipping in the air, and the handbrake no longer turns the car round (it still brakes). The horn, "back on its wheels", calling the car, the water pistol and everything else stay. In a LAN game the host's mode counts for everyone.
 
-**Fun settings:** the car is made of rubber: after a crash or a hard landing it squashes and springs back (only for the eye). Settings → Fun switches the car jump, the stunt points (on, counter only, or off; always off in races) and the rubber car off, each on its own.
+**Fun settings:** the car is made of rubber: after a crash or a hard landing it squashes and springs back (only for the eye). Settings → Fun switches the car jump, the stunt points (on, counter only, or off; always off in races) and the rubber car off, each on its own. Your choices are kept while you drive Standard: their rows are grey there and count again as soon as you switch to Arcade.
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
 
-1. **One player hosts:** "Choose area" → pick an area → **"Host game"**. If the others don't have this area, tick **"Give the area to players who don't have it"** first (they then get the whole map, including where it is: see [Privacy](#privacy)). Beside it, **"Driving model for everyone"** picks Arcade or Standard for the whole game.
-2. **The others join:** **"Play together"** on the start screen lists the games in your network → pick the game → **"Join"** (or **"Get area"** first if you don't have it). Type your name there; pick your figure and colour beside it. **Every player has their own colour, first come, first served:** colours others already have are greyed out; 10 colours to pick from; you can switch to a free one during the game (Esc → Settings or the map). Traffic lights show the same colour for every player.
+1. **One player hosts:** "Drive" → pick a map → **"Host"**. If the others don't have this map, tick **"As a host: give the map to players who don't have it"** first (they then get the whole map, including where it is: see [Privacy](#privacy)). The driving mode at the top of "Drive" (Arcade or Standard) is the same for every car in that game.
+2. **The others join:** **"Join game"** on the main menu lists the games in your network, each with whether its version matches yours and whether the map is fetched from the host first → pick the game → **"Join"**. Name, figure, colour and car are chosen under "Character" on the main menu. **Every player has their own colour, first come, first served:** colours others already have are greyed out; 10 colours to pick from. Traffic lights show the same colour for every player. The pause menu's "Players" lists everyone in the game.
 3. **Not listed?** Guest Wi-Fi or a firewall may block it: type the address the host's screen shows under **"Join by address"**. The game uses UDP ports 7777 and 7778, and 7779 for sharing an area.
 
 Everyone drives their own car and walks with their own figure, and you hear the others' cars around you. Press **F** next to another player's car to ride along (the driver sees your name over their car). Bump into each other, race, or soak each other with the water pistol: nobody loses anything. *Esc* and the map don't pause the game for the others.
@@ -131,7 +156,7 @@ For **Windows PCs with an Intel or AMD processor** (64-bit; almost all desktop P
 Found a spot that looks wrong (a hole, a wall in the way, a floating tree)? The game can pack it up for you, and you send it by email.
 
 1. **Mark the spot:** drive or walk there and press **M**. A box opens: type what you noticed (e.g. "car can't pass under the bridge") and press **Enter**. The game takes a screenshot. Mark as many spots as you like.
-2. **Make the feedback file:** press **Esc** → **Send feedback**.
+2. **Make the feedback file:** choose **Send feedback** on the main menu (while driving: **Esc** → **Back to main menu** first).
    - Tick the marks you want to send (all are ticked).
    - **Include where this map is:** tick this box only if you agree. It lets the developer rebuild your map and fix the problem, but it also shows where your map is, which may be where you live (see [Privacy](#privacy)). Without it, the area and street names on the screenshots are blacked out, and the problem is harder to reproduce.
    - Click **Create feedback file**. After a few seconds the file `HomeRoute-feedback-<date>.zip` is in your **Downloads** folder (usually under 1 MB per mark).
