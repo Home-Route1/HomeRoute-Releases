@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.2.8 (25 December 2026): the game's new face**: every screen in one dark, colourful look with a new main menu and a small pause menu, five more cars to choose and a horn, a **route planner** in the map whose route the autopilot can drive, and "Standard" as the serious driving mode without the fun options. **No rebuild needed:** maps from 0.2.7 stay current (map version 11); older maps are rebuilt once (the list of maps says "rebuild recommended").
-> *0.2.8: das neue Gesicht des Spiels: alle Bildschirme in einem dunklen, bunten Look mit neuem Hauptmenü und kleinem Pausenmenü, fünf weitere Autos zur Wahl und eine Hupe, ein Routenplaner in der Karte, dessen Route der Autopilot fahren kann, und „Standard" als ernster Fahrmodus ohne die Spaß-Optionen. Kein Neubau nötig: Karten aus 0.2.7 bleiben aktuell (Kartenversion 11); ältere Karten einmal neu bauen (die Kartenliste sagt „rebuild recommended").*
+> **0.2.9 (29 December 2026): fewer walls and pits, and the game speaks German**: many more spots where the road was blocked, bent or broken are repaired, most of them at bridges, tunnels and junctions; broad bridges are whole decks, main roads keep their real width, trams lie flush in junctions. New: German as well as English (first row of Settings), and a **Controls** page with a picture of your device, where you can change keys and buttons. **Rebuild your maps** once (the list of maps says "rebuild recommended"): the map version rises to 12.
+> *0.2.9: weniger Wände und Gruben, und das Spiel spricht Deutsch: viele weitere Stellen, an denen die Straße versperrt, verbogen oder kaputt war, sind repariert, die meisten an Brücken, Tunneln und Kreuzungen; breite Brücken sind ganze Flächen, Hauptstraßen behalten ihre echte Breite, Straßenbahnen liegen in Kreuzungen bündig im Asphalt. Neu: Deutsch neben Englisch (erste Zeile der Einstellungen) und eine Seite „Steuerung" mit einem Bild deines Geräts, auf der du Tasten und Knöpfe ändern kannst. Karten einmal neu bauen (die Kartenliste sagt „Aktualisieren empfohlen"): die Kartenversion steigt auf 12.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -58,16 +58,17 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
      ```
 3. The first start takes a little longer (up to a minute) while the graphics are prepared.
 
-**Steam / Steam Deck:** to start the game from Steam (on the Steam Deck: in desktop mode), open Steam → Games → "Add a Non-Steam Game to My Library" and choose `HomeRoute.sh`. The game brings its own icon and start-up picture; the folder `SteamArt` beside the game holds pictures for the Steam library (how to set them: `README.txt` in the archive).
+**Steam / Steam Deck:** to start the game from Steam (on the Steam Deck: in desktop mode), open Steam → Games → "Add a Non-Steam Game to My Library" and choose `HomeRoute.sh`. The game brings its own icon and start-up picture; the folder `SteamArt` beside the game holds pictures for the Steam library (how to set them: `README.txt` in the archive, German: `LIESMICH.txt`).
 
 ### 4. Play
 - **The main menu** has a list on the left (Continue, Character, Drive, Join game, Settings, Controls, Credits, Send feedback, Quit game) and the chosen entry's page on the right. At the very first start the **Character** page opens: choose a name, a figure (prince or princess), a colour and one of six cars (sedan, small car, estate car, SUV, van, camper van). Gamepad: A goes from the list into its page, B one level back.
 - **First time:** "Drive" → "Starter Town" → **"Play"**: a made-up village, playable at once. Later, **"Continue"** at the top of the list starts the map you drove last.
 - **Build your own place:** "Drive" → "New area" → type a town or street → pick a hit → choose the size and the photo quality (the estimated build time stands beside them) → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size; you may leave the page meanwhile, the "Drive" entry shows the progress. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast), **Saxony**, **Lower Saxony**, **Bremen**, **Hamburg**, **Bavaria**, **Baden-Württemberg**, **Saarland** and **Saxony-Anhalt**, also across the German–Polish border (the Polish side downloads slowly, about half an hour for 3 × 3 km); other German states as far as they publish open 3D building data.
-- **While driving**, Esc (gamepad: Menu) opens the small pause menu: Resume, Settings, Controls, Players (in a LAN game), Back to main menu, Quit game. A few key hints at the bottom left show what works right now; "Controls" lists every key and button.
+- **While driving**, Esc (gamepad: Menu) opens the small pause menu: Resume, Settings, Controls, Players (in a LAN game), Back to main menu, Quit game. A few key hints at the bottom left show what works right now; "Controls" shows every key and button on a picture of your keyboard, gamepad or Steam Deck, and "Change keys" there gives an action another key or button (saved; "Default" puts it back).
+- **Language:** the first row of "Settings" ("Language · Sprache") offers System, English and Deutsch. In the Steam Deck's game mode the system reports English: choose Deutsch there once.
 - **Choppy?** Choose **Low** in "Settings". The size of the menus is a setting too (Settings → Display: Automatic, Small, Medium, Large).
 
-**Keys and gamepad**
+**Keys and gamepad** (the defaults; you can change most of them under "Controls")
 
 A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth; pair a Bluetooth pad in your system's settings first) and the Steam Deck.
 
