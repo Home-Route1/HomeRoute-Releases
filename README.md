@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.2.10 (30 December 2026): elevated roads, slip roads and church towers**: more spots where the road was blocked, bent or broken are repaired, most of them on elevated roads, on bridges and where slip roads join them or go into a tunnel; trams lie on the bridges they share with a road, and churches get their missing towers. If building a map stopped with a "GEOSException" in 0.2.9, build it again: that fault is gone. **Rebuild your maps** once (the list of maps says "rebuild recommended"): the map version rises to 14.
-> *0.2.10: Hochstraßen, Auffahrten und Kirchtürme: weitere Stellen, an denen die Straße versperrt, verbogen oder kaputt war, sind repariert, die meisten auf Hochstraßen, auf Brücken und dort, wo Auffahrten auf sie treffen oder in einen Tunnel führen; Straßenbahnen liegen auf den Brücken, die sie sich mit einer Straße teilen, und Kirchen bekommen ihre fehlenden Türme. Brach der Bau einer Karte in 0.2.9 mit einer „GEOSException" ab, bau sie noch einmal: Der Fehler ist behoben. Karten einmal neu bauen (die Kartenliste sagt „Aktualisieren empfohlen"): die Kartenversion steigt auf 14.*
+> **0.2.11 (2 January 2027): towns that look lived in, and race tracks**: streets, footways, road markings, old houses and garden walls show their age (the setting "Wear" turns it off); circuits, kart tracks and motocross tracks are on the map and can be driven; caravans and tents stand on campsites; trees and hedges have leaves of their own; reed, heather and marram grass grow where the map names them. More spots where the road was blocked or broken are repaired, most of them at bridges and tunnel portals. **Rebuild your maps** once (the list of maps says "rebuild recommended"): the map version rises to 15.
+> *0.2.11: Orte, denen man ihr Alter ansieht, und Rennstrecken: Straßen, Gehwege, Markierungen, alte Häuser und Gartenmauern zeigen Gebrauchsspuren (abschaltbar über die Einstellung „Gebrauchsspuren"); Rennstrecken, Kartbahnen und Motocross-Strecken sind auf der Karte und befahrbar; auf Campingplätzen stehen Wohnwagen und Zelte; Bäume und Hecken haben eigenes Laub; Schilf, Heide und Strandhafer wachsen, wo die Karte sie nennt. Weitere Stellen, an denen die Straße versperrt oder kaputt war, sind repariert, die meisten an Brücken und Tunneleinfahrten. Karten einmal neu bauen (die Kartenliste sagt „Aktualisieren empfohlen"): die Kartenversion steigt auf 15.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -19,6 +19,11 @@ Drive and walk through real places, built on your PC from open map data.
   <img src="images/character.jpg" width="32%" alt="The Character page: name, prince or princess, colour and one of six cars">
   <img src="images/route-planner.jpg" width="32%" alt="The map with the route planner: a route through the starter town as a line, start and destination fields at the left">
   <img src="images/route-hint.jpg" width="32%" alt="Driving along a route: the line at the top left says the next turn and how far it is, the autopilot drives">
+</p>
+<p align="center">
+  <img src="images/new-markings.jpg" width="32%" alt="New in 0.2.11, before and after: the paint of a zebra crossing is chipped">
+  <img src="images/new-trees.jpg" width="32%" alt="New in 0.2.11, before and after: a maple and a weeping willow with crowns of their own">
+  <img src="images/new-reed.jpg" width="32%" alt="New in 0.2.11, before and after: reed beside a country road">
 </p>
 <p align="center"><sub>All pictures from the starter town that comes with the game (no real place); CC BY-SA 4.0, as they show the prince figure.</sub></p>
 
